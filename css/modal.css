@@ -46,14 +46,14 @@
   top: 24px;
   border: 1px solid var(--NAVY-BLUE-MODAL, rgba(46, 47, 66, 0.4));
   background: var(--CORNFLOWER, #e7e9fc);
-  transition-property: border, background-color;
+  transition-property: border-color, background-color;
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .modal-close:hover,
 .modal-close:focus {
-  border: 1px solid var(--OCEAN, #404bbf);
+  border-color:  var(--OCEAN, #404bbf);
   background-color: var(--OCEAN, #404bbf);
 }
 
