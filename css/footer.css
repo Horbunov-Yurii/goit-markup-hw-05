@@ -99,7 +99,7 @@ margin-bottom: 16px;
 .footer-input{
 color: var(--WHITE, #FFF);
 font-size: 12px;
-line-height: 1.16;
+line-height: 1.17;
 letter-spacing: 0.04em;
 width: 264.0px;
 height: 40.0px;
@@ -108,7 +108,7 @@ border-radius: 4px;
 outline: none;
 border: 1px solid var(--WHITE, #FFF);
 background-color: transparent;
-transition-property: border;
+transition-property: border-color;
 transition-duration: 250ms;
 transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -119,7 +119,7 @@ transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 
 .footer-input:hover,
 .footer-input:focus{
-  border: 1px solid var(--GREEN, #31D0AA);
+  border-color: var(--GREEN, #31D0AA);
 }
 
 .footer-btn{

@@ -11,9 +11,9 @@
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
- transition-property: opacity, visibility;
- transition-duration: 250ms;
- transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-property: opacity, visibility;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .backdrop.is-open {
@@ -21,7 +21,6 @@
   pointer-events: auto;
   opacity: 1;
 }
-
 
 .modal {
   position: relative;
@@ -80,7 +79,7 @@
   margin-bottom: 16px;
 }
 
-.model-lable {
+.modal-lable {
   color: var(--LIGHT-SLATE, #8e8f99);
   font-size: 12px;
   line-height: 1.16;
@@ -89,11 +88,11 @@
   display: block;
 }
 
-.model-wrap {
+.modal-wrap {
   position: relative;
 }
 
-.model-input {
+.modal-input {
   width: 100%;
   height: 40px;
   padding: 8px 38px;
@@ -106,12 +105,12 @@
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.model-input:hover,
-.model-input:focus {
+.modal-input:hover,
+.modal-input:focus {
   border: 1px solid var(--IRIS, #4d5ae5);
 }
 
-.model-icon {
+.modal-icon {
   position: absolute;
   top: 50%;
   left: 19px;
@@ -122,12 +121,12 @@
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.model-input:hover + .model-icon,
-.model-input:focus + .model-icon {
+.modal-input:hover + .modal-icon,
+.modal-input:focus + .modal-icon {
   fill: var(--IRIS, #4d5ae5);
 }
 
-.model-comment {
+.modal-comment {
   display: block;
   width: 100%;
   height: 120px;
@@ -146,12 +145,12 @@
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.model-comment:hover,
-.model-comment:focus {
+.modal-comment:hover,
+.modal-comment:focus {
   border: 1px solid var(--IRIS, #4d5ae5);
 }
 
-.model-box {
+.modal-box {
   display: flex;
   align-items: center;
   margin-bottom: 24px;
@@ -159,21 +158,21 @@
   position: relative;
 }
 
-.model-check {
+.modal-check {
   position: absolute;
   width: 1px;
   height: 1px;
   opacity: 0;
 }
 
-.model-groop {
+.modal-groop {
   display: flex;
   align-items: center;
   cursor: pointer;
 }
 
 /* Кастомний квадрат */
-.model-groop span:first-child {
+.modal-groop span:first-child {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -188,8 +187,8 @@
 }
 
 /* Галочка прихована */
-.model-castom {
-    fill: var(--DAIRY, #fcfcfc);
+.modal-castom {
+  fill: var(--DAIRY, #fcfcfc);
   opacity: 0;
   transition-property: opacity;
   transition-duration: 250ms;
@@ -197,22 +196,22 @@
 }
 
 /* Вибраний checkbox */
-.model-check:checked + .model-groop span:first-child {
+.modal-check:checked + .modal-groop span:first-child {
   background-color: var(--IRIS, #4d5ae5);
   border-color: var(--IRIS, #4d5ae5);
 }
 
-.model-check:focus-visible + .model-groop span:first-child {
+.modal-check:focus-visible + .modal-groop span:first-child {
   outline: 2px solid var(--IRIS, #4d5ae5);
   outline-offset: 2px;
 }
 
 /* Показуємо галочку */
-.model-check:checked + .model-groop .model-castom {
+.modal-check:checked + .modal-groop .modal-castom {
   opacity: 1;
 }
 
-.model-desk {
+.modal-desk {
   color: var(--LIGHT-SLATE, #8e8f99);
   font-size: 12px;
   line-height: 1.33;
@@ -222,7 +221,7 @@
   margin-left: 8px;
 }
 
-.model-link {
+.modal-link {
   color: var(--IRIS, #4d5ae5);
   font-size: 12px;
   line-height: 1.33;
@@ -236,7 +235,7 @@
   margin-left: 4px;
 }
 
-.model-send {
+.modal-send {
   color: var(--WHITE, #fff);
   font-size: 16px;
   font-weight: 500;
@@ -255,7 +254,7 @@
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.model-send:hover,
-.model-send:focus {
+.modal-send:hover,
+.modal-send:focus {
   background-color: var(--OCEAN, #404bbf);
 }

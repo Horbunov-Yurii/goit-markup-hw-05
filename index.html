@@ -473,7 +473,7 @@
               placeholder="E-mail"
             />
             <button class="footer-btn" type="submit">
-              Subscribe<svg width="24" height="20" class="footer-send">
+              Subscribe<svg width="24" height="24" class="footer-send">
                 <use href="./images/icons.svg#send"></use>
               </svg>
             </button>
@@ -481,7 +481,7 @@
         </div>
       </div>
     </footer>
-    <div class="backdrop">
+    <div class="backdrop is-open" id="modal">
       <div class="modal">
         <button class="modal-close" type="button">
           <svg width="8" height="8" class="modal-cros">
@@ -492,52 +492,52 @@
           Leave your contacts and we will call you back
         </h2>
         <form class="modal-form">
-          <label class="model-lable" for="userName">Name</label>
-          <div class="model-wrap">
+          <label class="modal-lable" for="userName">Name</label>
+          <div class="modal-wrap">
             <input
-              class="model-input"
+              class="modal-input"
               name="userName"
               id="userName"
               type="text"
               required
             />
-            <svg class="model-icon" width="18" height="24">
+            <svg class="modal-icon" width="18" height="24">
               <use href="./images/icons.svg#person"></use>
             </svg>
           </div>
 
-          <label class="model-lable" for="userPhone">Phone</label>
-          <div class="model-wrap">
+          <label class="modal-lable" for="userPhone">Phone</label>
+          <div class="modal-wrap">
             <input
-              class="model-input"
+              class="modal-input"
               name="userPhone"
               id="userPhone"
               type="tel"
               required
             />
-            <svg class="model-icon" width="18" height="24">
+            <svg class="modal-icon" width="18" height="24">
               <use href="./images/icons.svg#icon-phone"></use>
             </svg>
           </div>
 
-          <label class="model-lable" for="userEmail">Email</label>
-          <div class="model-wrap">
+          <label class="modal-lable" for="userEmail">Email</label>
+          <div class="modal-wrap">
             <input
-              class="model-input"
+              class="modal-input"
               name="userEmail"
               id="userEmail"
               type="email"
               required
             />
-            <svg class="model-icon" width="18" height="24">
+            <svg class="modal-icon" width="18" height="24">
               <use href="./images/icons.svg#icon-email"></use>
             </svg>
           </div>
 
-          <label class="model-lable"
+          <label class="modal-lable"
             >Comment
             <textarea
-              class="model-comment"
+              class="modal-comment"
               name="userComment"
               placeholder="Text input"
             ></textarea>
@@ -545,30 +545,30 @@
 
           <!-- робота з кастомним чекбоксом -->
 
-          <div class="model-box">
+          <div class="modal-box">
             <input
-              class="model-check"
+              class="modal-check"
               id="check"
               type="checkbox"
               name="userChecked"
               required
             />
-            <label class="model-groop" for="check">
+            <label class="modal-groop" for="check">
               <span>
-                <svg class="model-castom" width="14" height="14">
+                <svg class="modal-castom" width="14" height="14">
                   <use href="./images/icons.svg#icon-checked" />
                 </svg>
               </span>
-              <span class="model-desk"
+              <span class="modal-desk"
                 >I accept the terms and conditions of the
-                <a class="model-link" href="#">Privacy Policy</a></span
+                <a class="modal-link" href="#">Privacy Policy</a></span
               >
             </label>
           </div>
 
           <!--====================== -->
 
-          <button class="model-send" type="submit">Send</button>
+          <button class="modal-send" type="submit">Send</button>
         </form>
       </div>
     </div>
