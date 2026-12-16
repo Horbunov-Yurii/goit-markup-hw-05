@@ -82,7 +82,7 @@
 .modal-lable {
   color: var(--LIGHT-SLATE, #8e8f99);
   font-size: 12px;
-  line-height: 1.16;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   margin-bottom: 4px;
   display: block;
@@ -106,7 +106,7 @@
   color: var(--SLATE, #434455);
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   outline: none;
 }
 
