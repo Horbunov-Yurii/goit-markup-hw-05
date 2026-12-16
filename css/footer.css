@@ -137,7 +137,7 @@ justify-content: center;
 border-radius: 4px;
 outline: none;
 background: var(--IRIS, #4D5AE5);
-border: 1px solid transparent;
+border: none;
 transition-property: background-color;
 transition-duration: 250ms;
 transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
